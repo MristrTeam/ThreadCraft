@@ -1,0 +1,24 @@
+{
+  "parent": "sborka:mristr",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "title": {
+      "text": "Центр мира"
+    },
+    "description": {
+      "text": "далековато зашли.."
+    },
+    "icon": {
+      "id": "minecraft:book",
+      "count": 1
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  }
+}

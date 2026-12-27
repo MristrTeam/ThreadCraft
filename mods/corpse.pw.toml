@@ -1,0 +1,12 @@
+filename = "corpse-neoforge-1.21.1-1.1.22.jar"
+name = "Corpse"
+side = "both"
+
+[download]
+hash = "0d73e082e4d5c0f185aa8030bcefb68c259d1107"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9289316
+project-id = 316582

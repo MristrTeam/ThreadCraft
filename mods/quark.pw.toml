@@ -1,0 +1,12 @@
+filename = "Quark-4.1-491.jar"
+name = "Quark"
+side = "both"
+
+[download]
+hash = "8e2e6a0066ffe3202e538ae8a54cff6aa01b1ec8"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10608123
+project-id = 243121

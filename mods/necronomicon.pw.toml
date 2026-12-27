@@ -1,0 +1,12 @@
+filename = "Necronomicon-NeoForge-1.6.0+1.21.jar"
+name = "Necronomicon API"
+side = "both"
+
+[download]
+hash = "4d81055810e07a94b68d16ab20ec298ad0d597a0"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 5772683
+project-id = 586157

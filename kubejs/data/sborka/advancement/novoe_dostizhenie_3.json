@@ -1,0 +1,24 @@
+{
+  "parent": "sborka:novoe_dostizhenie_2",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "title": {
+      "text": "Хлеп"
+    },
+    "description": {
+      "text": ""
+    },
+    "icon": {
+      "id": "minecraft:bread",
+      "count": 1
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  }
+}

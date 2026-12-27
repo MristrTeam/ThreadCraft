@@ -1,0 +1,12 @@
+filename = "createtreadmill-1.13.jar"
+name = "Create: Treadmill"
+side = "both"
+
+[download]
+hash = "eb34b215b5d1370e1a9a570940b23b696a57368c"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8493747
+project-id = 1434062

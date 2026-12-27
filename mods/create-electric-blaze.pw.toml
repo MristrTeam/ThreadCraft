@@ -1,0 +1,12 @@
+filename = "create_electric_blaze-1.0.0.jar"
+name = "Create: Electric Blaze"
+side = "both"
+
+[download]
+hash = "f6674fc95849042ddcb49fe43b532c9fcd192e91"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8003813
+project-id = 1527490

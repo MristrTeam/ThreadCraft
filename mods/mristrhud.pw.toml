@@ -1,0 +1,12 @@
+filename = "mristrhud-1.0.0.jar"
+name = "MristrHud"
+side = "client"
+
+[download]
+hash = "4397f0bfaadea62ffeea6f2f45ec621f788d2cb0dd6667e826236c0260e13b93be05534fbb27478e19f70361480a732a9afe9e2a823c6d49000db2a87113912f"
+hash-format = "sha512"
+url = "https://cdn.modrinth.com/data/OstocgW3/versions/qFjkzNXa/mristrhud-1.0.0.jar"
+
+[update.modrinth]
+mod-id = "OstocgW3"
+version = "qFjkzNXa"

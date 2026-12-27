@@ -1,0 +1,12 @@
+filename = "veinminer-enchant-2.14.1-1.21.1.jar"
+name = "VeinMiner Enchantment"
+side = "both"
+
+[download]
+hash = "c5f94cec2055c1aa8c256e059db99eab40de438b"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9947822
+project-id = 1556603

@@ -1,0 +1,12 @@
+filename = "camc-NEOFORGE-0.1.22-1.21.1.jar"
+name = "Create Aeronautics: Mekanism Compatibility Continued"
+side = "both"
+
+[download]
+hash = "cf2d5cf90b37ab4096095e3925f1249c4d661f1a"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9156921
+project-id = 1742873

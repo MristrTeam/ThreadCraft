@@ -1,0 +1,172 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "23f2f7b2d5e479bf"
+	group: ""
+	icon: {
+		id: "kubejs:mristr"
+	}
+	id: "23F2F7B2D5E479BF"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["691A3D5798AD3C6D"]
+			id: "0309D8F18998AD2F"
+			rewards: [{
+				description: "Солевой?"
+				id: "544916642E4B88C1"
+				type: "toast"
+			}]
+			tasks: [{
+				id: "6C3A35379FEFF201"
+				item: { count: 1, id: "mekanism:salt" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0309D8F18998AD2F"]
+			id: "21BB589E279C9FFC"
+			tasks: [{
+				id: "7F897C03EBC0DC45"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["21BB589E279C9FFC"]
+			id: "4E82CF7651C1F51C"
+			tasks: [{
+				id: "3DEBCBD7913709AE"
+				item: { count: 1, id: "create:large_water_wheel" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4E82CF7651C1F51C"]
+			id: "4C494FFD82310115"
+			tasks: [
+				{
+					id: "05AEA824427607FA"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_port" }
+					type: "item"
+				}
+				{
+					id: "1BE5CAA15BCCE7C6"
+					item: { count: 1, id: "mekanismgenerators:fission_fuel_assembly" }
+					type: "item"
+				}
+				{
+					id: "14D1661119DF1887"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }
+					type: "item"
+				}
+				{
+					id: "2A7389F196189B54"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_logic_adapter" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4C494FFD82310115"]
+			id: "43D3B4F94A0F903B"
+			tasks: [{
+				id: "42FF09F4BDF0AF60"
+				item: { count: 1, id: "mekanism:raw_uranium" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["43D3B4F94A0F903B"]
+			id: "26E5A70533A6D2AE"
+			optional: true
+			rewards: [
+				{
+					id: "0538B56F90FF7E30"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "41CA69A0AC0C51D2"
+					item: { count: 1, id: "kubejs:mristr" }
+					type: "item"
+				}
+				{
+					advancement: "sborka:novoe_dostizhenie"
+					criterion: ""
+					id: "2CDA603E4CF90585"
+					type: "advancement"
+				}
+			]
+			shape: "octagon"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "367B91A9A1568A20"
+				ignore_dimension: true
+				position: [I;
+					0
+					0
+					0
+				]
+				size: [I;
+					1
+					32000
+					1
+				]
+				type: "location"
+			}]
+			x: 13.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["43D3B4F94A0F903B"]
+			id: "409757068224EFA3"
+			rewards: [{
+				id: "446F1F89BEB12116"
+				type: "stage"
+				stage: "mristr:mristritem"
+				add: true
+			}]
+			tasks: [{
+				id: "720E426D6E3C334B"
+				observation_type: "block"
+				timer: 10L
+				to_observe: "mekanism:radioactive_waste_barrel"
+				type: "observation"
+			}]
+			x: 13.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["409757068224EFA3"]
+			id: "0E03F7CB9F3DDFB7"
+			tasks: [{
+				id: "2B8C20658C67224B"
+				item: { count: 1, id: "kubejs:mristr" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -1.0d
+		}
+		{
+			id: "691A3D5798AD3C6D"
+			tasks: [{
+				id: "1D4E2067C08A9049"
+				type: "checkmark"
+			}]
+			x: -9.0d
+			y: -1.0d
+		}
+	]
+}

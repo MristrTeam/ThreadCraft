@@ -1,0 +1,12 @@
+filename = "voicechat-discord-neoforge-1.20.5-3.2.2.jar"
+name = "Simple Voice Chat Discord Bridge"
+side = "server"
+
+[download]
+hash = "2bfef6bc835d4b99004a8a3566296c71045879380a86160fab2e258c4a34c24e2af7154ae932683c247522b41621cd28d87cd84ebe2f0f1d08fb3c8214dd1e99"
+hash-format = "sha512"
+url = "https://cdn.modrinth.com/data/S1jG5YV5/versions/F4AtB3Lv/voicechat-discord-neoforge-1.20.5-3.2.2.jar"
+
+[update.modrinth]
+mod-id = "S1jG5YV5"
+version = "F4AtB3Lv"

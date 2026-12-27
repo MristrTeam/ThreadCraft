@@ -1,0 +1,12 @@
+filename = "create_big_cannons_security_breach-1.1.0.jar"
+name = "Create Big Cannons: Security Breach"
+side = "both"
+
+[download]
+hash = "056cc492497b786b706d065dd99368494854b831"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9782365
+project-id = 1663819

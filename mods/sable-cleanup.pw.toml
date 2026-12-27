@@ -1,0 +1,12 @@
+filename = "Sable_Cleanup_0.4.0.jar"
+name = "Sable CleanUp"
+side = "both"
+
+[download]
+hash = "d6fb7fe25a3d20e8c4b95941aad0bd2e60003a3a2b6a1a8347c52268cbefa1f20661672f64fb6bff64e3c26e2d987deb966073ecad6fdd692a57d9b9bdd57347"
+hash-format = "sha512"
+url = "https://cdn.modrinth.com/data/wVnz7KNf/versions/jSPWQAww/Sable_Cleanup_0.4.0.jar"
+
+[update.modrinth]
+mod-id = "wVnz7KNf"
+version = "jSPWQAww"

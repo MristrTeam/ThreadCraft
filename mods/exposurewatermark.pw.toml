@@ -1,0 +1,12 @@
+filename = "camerawatermark0.1.0.jar"
+name = "exposure: watermark"
+side = "both"
+
+[download]
+hash = "4795f9c26ff9effae9b157efc9798f0bbb977476487a112c823eef6f32ff72b02992bbd229f10847952bcfb79fb7560bb086d8c2d28512d8660fb4e29a8ecb7f"
+hash-format = "sha512"
+url = "https://cdn.modrinth.com/data/q29UHzSr/versions/O2wzAxCu/camerawatermark0.1.0.jar"
+
+[update.modrinth]
+mod-id = "q29UHzSr"
+version = "O2wzAxCu"

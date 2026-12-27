@@ -1,0 +1,12 @@
+filename = "ponderer-1.21.1-neoforge-1.12.3.jar"
+name = "Ponderer - 思索者"
+side = "both"
+
+[download]
+hash = "6d92fdbcafc64c8f2da52b56a1cfc249b5ef3c200b4e72e8b48c917c9bac8e081bfb99bb612a1d3cc14a0a658bcc49dd7729a4f66ca2e5420f6a26bad39c6101"
+hash-format = "sha512"
+url = "https://cdn.modrinth.com/data/voXQB5Hr/versions/7ruBoDjP/ponderer-1.21.1-neoforge-1.12.3.jar"
+
+[update.modrinth]
+mod-id = "voXQB5Hr"
+version = "7ruBoDjP"

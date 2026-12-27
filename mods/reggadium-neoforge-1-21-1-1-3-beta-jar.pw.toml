@@ -1,0 +1,12 @@
+filename = "reggadium-neoforge-1.21.1-1.3-beta.jar"
+name = "reggadium-neoforge-1.21.1-1.3-beta.jar"
+side = "both"
+
+[download]
+hash = "138b15b5ec9ed84b87a6520d5470c018b1397dfa"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9401116
+project-id = 1772884

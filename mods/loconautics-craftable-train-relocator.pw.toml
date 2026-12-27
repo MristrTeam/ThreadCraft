@@ -1,0 +1,12 @@
+filename = "loconautics-craftable-train-relocator-1.0.jar"
+name = "Loconautics: Craftable Train Relocator"
+side = "both"
+
+[download]
+hash = "b7d8df5cd1fd937ed21a7ba2b799d1c155163d4e303eba84d004e8fb95eab2d708945fd9ef50811d18bf8500f2e28f837721bbd42b93c96762b49781c4756d92"
+hash-format = "sha512"
+url = "https://cdn.modrinth.com/data/8PXRGqVV/versions/hkU2fgwf/loconautics-craftable-train-relocator-1.0.jar"
+
+[update.modrinth]
+mod-id = "8PXRGqVV"
+version = "hkU2fgwf"

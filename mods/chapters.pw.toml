@@ -1,0 +1,12 @@
+filename = "chapters-1.6.jar"
+name = "Chapters"
+side = "both"
+
+[download]
+hash = "9d6142339a064ba297e6c62231071bae70c057c7"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9752645
+project-id = 1538047

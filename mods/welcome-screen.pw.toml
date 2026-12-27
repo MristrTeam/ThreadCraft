@@ -1,0 +1,12 @@
+filename = "welcomescreen-neoforge-1.0.0-1.21.1.jar"
+name = "Welcome Screen (Modpack Utils Series)"
+side = "both"
+
+[download]
+hash = "90039ea64081f182cb8569a20c383e86e291c4a3"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 6158681
+project-id = 1193211

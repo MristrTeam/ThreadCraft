@@ -1,0 +1,12 @@
+filename = "Zeta-1.1-41.jar"
+name = "Zeta"
+side = "both"
+
+[download]
+hash = "494fda38fd83341e5b72d026e79218e61c2d9212"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9804404
+project-id = 968868

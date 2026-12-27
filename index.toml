@@ -1,0 +1,1185 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/create-aeronautics-encased-fluid-pipes.pw.toml"
+hash = "1c84fa01ac445f247478bc9210b1cef9fb88801b74f19987ee59f39ad693dad5"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-compatability.pw.toml"
+hash = "6c1a7eb3ee5f7050ed65be394f6031ddb75716ef9a80a59721f6283507c88a00"
+metafile = true
+
+[[files]]
+file = "mods/create-aeroworks.pw.toml"
+hash = "2806a7783c60341d568a53421f1eae6ff78c33a872bba6c8aa7806189d8a118f"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "f48464043462c52020fad5892ef3b21b1b6ef47f9532fa5ca74f0e1097a23432"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "b40e7c114d43152f6550781eecb2fbd8f027eee1c6f6783ccf3aab4da64e78bd"
+metafile = true
+
+[[files]]
+file = "mods/axes-are-weapons.pw.toml"
+hash = "6cc081fa884e03044b63e8a169aa51e7bcd9728d2e7541f2576c529914d1cc85"
+metafile = true
+
+[[files]]
+file = "mods/azimuth-api.pw.toml"
+hash = "5fe61e859e58af1f92a93d0fd7113bd4ad6e1d07990dc23de5a1c8b29bc33327"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "51cba865ded2fb8c31d02eeacb5352c901b1fa99841fe331ec2191c3eded7d95"
+metafile = true
+
+[[files]]
+file = "mods/badpackets.pw.toml"
+hash = "9258dd007d1a5cfbada64f901128c1f54959266750088075ce99f01c15fd7514"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "3c719ee9c4cfb5416f85bf5c6ca968940ceb3cd119c31b094b5d44eadea31326"
+metafile = true
+
+[[files]]
+file = "mods/create-bits-n-bobs.pw.toml"
+hash = "d007fde3a2373bb2a53c2f8fdea1866f250987a221b93b95b9e9c8307fd767d1"
+metafile = true
+
+[[files]]
+file = "mods/bridging-mod.pw.toml"
+hash = "7f91d5b37041b09c0f56a78d295b8921bceef7c805ced6cc1d8db39411f64a0e"
+metafile = true
+
+[[files]]
+file = "mods/c2me-neoforge.pw.toml"
+hash = "d5fc34bbf9ffaec4165be535e9dd34b8e6da39f70400029ae8f173c1d8496732"
+metafile = true
+
+[[files]]
+file = "mods/exposurewatermark.pw.toml"
+hash = "2428a91d7002699c82186eb68330dd27a7a4c8379ed5ec89319e415c9c4c88e7"
+metafile = true
+
+[[files]]
+file = "mods/cbc-enchanced-shells-create-big-cannons.pw.toml"
+hash = "094b648f2e38bd41f45a2db55c575418edefb1acb645a6be431b446853bcb51f"
+metafile = true
+
+[[files]]
+file = "mods/chat-tools.pw.toml"
+hash = "3572dce03d0b287ff8f89b814b72130c093ed5c6854be7a31fadbbdcc2c83e42"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "b5c3eedc74105c9083ff38ce2a80c154d769eb482e293734f423d3066e9cbe90"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "e372e66cbefab7a9db9c37c676b868983c247d1028f5b61d234508e403b0c86e"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "628dcc6167ea72ded59a3901aadaa1df40b0debd3757743f82265674e46ede1a"
+metafile = true
+
+[[files]]
+file = "mods/copycats.pw.toml"
+hash = "769241cc3dec6aaf5974bb7ae14814ac0e1821d2bfcd0d2ce0d1769ef1e1a57a"
+metafile = true
+
+[[files]]
+file = "mods/coroutil.pw.toml"
+hash = "707aae9a5395cb14c1ce41c191cd8d883bb4992fd759104c66b1c44c8fca4954"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "2520dced158c2a382821fc2f362c057560699e47cb4bbdbfab6b626782ec3d5d"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics.pw.toml"
+hash = "475ae501837906eaabf58202ad2c2f4feaa6af7f3b1931a244dbbbb7023e925f"
+metafile = true
+
+[[files]]
+file = "mods/createaddition.pw.toml"
+hash = "fc16a02a7e446a59b4926d849ba296d7ddd44175c1b03e855c41b676c18d941b"
+metafile = true
+
+[[files]]
+file = "mods/create-additional-logistics.pw.toml"
+hash = "21dfa1704e686eca3f1d1c4c1a6bcef7dcf0ee3130d34aaacfae8e138b8b780f"
+metafile = true
+
+[[files]]
+file = "mods/create-big-cannons.pw.toml"
+hash = "ff7bd5ba874c651376da8411b9a0aad581ecbaaa95a9e27cae6c354b71bb4869"
+metafile = true
+
+[[files]]
+file = "mods/create-contraption-terminals.pw.toml"
+hash = "385428326f3805904319ae2ee7d2c48e73653e8ce867d0848f4746a874c96108"
+metafile = true
+
+[[files]]
+file = "mods/create-deco.pw.toml"
+hash = "e7b2ab44a2a9ce36acf1a4f56a0f83d4904f1610c670854a9790424ea99e6bfc"
+metafile = true
+
+[[files]]
+file = "mods/create-diesel-generators.pw.toml"
+hash = "19b0b63c1c1dc1bcf30a1890a07266f32332c9696fa490d7af6c1564f2b1f2e2"
+metafile = true
+
+[[files]]
+file = "mods/create-goggles.pw.toml"
+hash = "f4f0f472dbfd40e05f306d174a99f5d9f4473e1232d86520b340608080add9d4"
+metafile = true
+
+[[files]]
+file = "mods/numismatics.pw.toml"
+hash = "b52ec439e60d078e10d8fed67835f433c82f537d81ab56e76d59f5f7acce122c"
+metafile = true
+
+[[files]]
+file = "mods/create-propulsion-simulated.pw.toml"
+hash = "cc237b2634db6f50da7b76df4cb248fabd18a3ad3f3e1188ec9b1190e3262b46"
+metafile = true
+
+[[files]]
+file = "mods/create-railways-navigator.pw.toml"
+hash = "c862e07e21a9bdb892e683e8605fbfef336832bb3c6e2a5d73701c159612e3bd"
+metafile = true
+
+[[files]]
+file = "mods/create-threaded-trains.pw.toml"
+hash = "0874764764b0fb2a8547ff551010cb389a44cae1b719a7fe321016393348d798"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-throwable-rope-connector.pw.toml"
+hash = "5ef8ee2f9d3c391329e5279428bf780cee855af4cba5992e8e5dc579c88856c3"
+metafile = true
+
+[[files]]
+file = "mods/create-connected.pw.toml"
+hash = "9412c22a81683a8bb7e418723c590634a51c79c676e9cde7d7853287e2731b34"
+metafile = true
+
+[[files]]
+file = "mods/hypertube.pw.toml"
+hash = "e237ffa3a3020ba6dba9d78cc50e69e25c0d111fed2fa561e551ffcc31014586"
+metafile = true
+
+[[files]]
+file = "mods/create-oxidized.pw.toml"
+hash = "ae05f3fd579eb39acb6eb65777e50b768ac3aa873dabc9305ccf22a5c9c9e421"
+metafile = true
+
+[[files]]
+file = "mods/create-pattern-schematics.pw.toml"
+hash = "61bc5372ccdefbefbc6d31ecd1419415417e12e019643837dc38642cdc80c9b9"
+metafile = true
+
+[[files]]
+file = "mods/create-power-loader.pw.toml"
+hash = "3cd20cb325c6e994700f02ef6df923f94642358a1afaa70605e2ea3c80ad7fed"
+metafile = true
+
+[[files]]
+file = "mods/create-radars.pw.toml"
+hash = "cb84133ea577ae9ad50f0c4d7e2b3b363230ab34a2d21b4077e5e9b36304e8d3"
+metafile = true
+
+[[files]]
+file = "mods/create-design-n-decor.pw.toml"
+hash = "5877ea83165783a9279ecafe4867ec11b71c608ba4356bb530c7b990bfdcb1c1"
+metafile = true
+
+[[files]]
+file = "mods/diegesis-api.pw.toml"
+hash = "3056daebbf3521be9a2ee1653435de9f421a54f249a5050d3129614c6a1b2e6a"
+metafile = true
+
+[[files]]
+file = "mods/double-doors.pw.toml"
+hash = "248e55ef00d8e0bdbf713115b02e5c2c537277b1ed542322e3c4d0875c512125"
+metafile = true
+
+[[files]]
+file = "mods/drippy-loading-screen.pw.toml"
+hash = "de15474b58944d12154c4d71f51d33ca1a7c21e3ffc485f2c4ae8ae92da96df3"
+metafile = true
+
+[[files]]
+file = "mods/effecttimerplus.pw.toml"
+hash = "23e02e5cf70266a647f77d619a5a30d1c73c5a56c9cf1f7a1d559a3ad3f24001"
+metafile = true
+
+[[files]]
+file = "mods/elevatormod.pw.toml"
+hash = "bf63966b618c9b6a9b27f3abd75c5bb07471eaa9d760b87373a5c5306bf74700"
+metafile = true
+
+[[files]]
+file = "mods/emojiful.pw.toml"
+hash = "4324bb923038c2cc4803000c8c77b9c9156aebf326eb878e424699b15f99ef08"
+metafile = true
+
+[[files]]
+file = "mods/emotecraft.pw.toml"
+hash = "f9717c4e4e6da1d7fb03f9875579555ff8b1ee090995d479d4e78d32f5aef458"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "11f48d3b6d328733faeee9d78c2ff76eae6cd2c5d4db00d934127115e4cc7abd"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "58b1b319f71f74e581d3f7f923321dd66036ef980fba13696558387ee3e83891"
+metafile = true
+
+[[files]]
+file = "mods/exposure.pw.toml"
+hash = "d011e2c7df7a157489202947fa45ff67a84e81950c73efdcff0fea0cc9fa7e6c"
+metafile = true
+
+[[files]]
+file = "mods/fancy-entity-renderer.pw.toml"
+hash = "6b323ebd71f97c241e325724a6a58aa6fe985660f76b6157544edf177778f297"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "33cc1f6511ae6947912c6678991f2b9edf787d1cb09dc9ce9b1f1a2487a9d628"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "137c116c21b478a5c3a13f84429dd1a21b2665bb5619846cfca78b21ba6a1b0c"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "a61f6a787a91a27bbe792568ed12edee6a71fe551c726d6bb46087f2d8744274"
+metafile = true
+
+[[files]]
+file = "mods/forgiving-void.pw.toml"
+hash = "70b82da89abbd8a8c0161652d5aad5751366992697cf1f19b1917c9365c675a1"
+metafile = true
+
+[[files]]
+file = "mods/glaidens-audio-aeronautics-compat.pw.toml"
+hash = "4d42aaa0a50e6045916351940486a2a81bbd7dc58673b04f780da7c02e12dc70"
+metafile = true
+
+[[files]]
+file = "mods/glaidens-audio.pw.toml"
+hash = "d199c85c23ae34c1b41d5250aff0ac264830d8a75bd148ec3066a4838841c5e5"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "1f803cf219c683d003bbea4b3b3204aca2daca144986623a9dba9150f004b51a"
+metafile = true
+
+[[files]]
+file = "mods/guideme.pw.toml"
+hash = "c9381f2f1bf2bf9724c1a8d4b13440f5d82a8fa91960e2244371ffae593b796e"
+metafile = true
+
+[[files]]
+file = "mods/handson-delight.pw.toml"
+hash = "85e1e5463e77b7f26f8eb2c8deece17f21e23a61f111225abbc134230cc143a6"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "ef9435cc3ef91fec0446a86fc45714154663509354a3e02cbc1e6876b7e8b2d9"
+metafile = true
+
+[[files]]
+file = "mods/interiors.pw.toml"
+hash = "908760115096995cbc28e4701f7816b59714ba2176e84fabd59b5f2f49b03798"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "afbbaf511f6fda4a4774f81e21e63728fdd04460daf6edae58fbd981ff2b5074"
+metafile = true
+
+[[files]]
+file = "mods/ji-afk-cinematic.pw.toml"
+hash = "9338fa323576c9d12b04a4de4d43734defd319762820119848fa7e770b2b6982"
+metafile = true
+
+[[files]]
+file = "mods/justenoughbreeding.pw.toml"
+hash = "edd7911475e770fd76d91a67644aad93725a1576af475e09f4d315d8ba8798a1"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "a9497ba63eb408c7764eccde4975b2ed75da506e4f99ca51efa6fec4df4c18d8"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-lang-forge.pw.toml"
+hash = "c8bc6d84811575c33cce3ceafcd5733e9953d621dc7a34cf5105086ec0c05ddd"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "46b5a35276092df8cf6b4f632228687d392a0dd87c762bd8e97f33136cf610cf"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "cd0e1423976e1d429a50ca735a5fc5cdaa971443697e7a0b4a4e6c49e364aa1d"
+metafile = true
+
+[[files]]
+file = "mods/loconautics.pw.toml"
+hash = "f286243f26644b57cc7974c6110af9869e946e843aba5d18c700e71df0f56f7b"
+metafile = true
+
+[[files]]
+file = "mods/loconautics-craftable-train-relocator.pw.toml"
+hash = "2ce55ae6ebd411ea5ad757f6a103571d259cd5b69524af1743cae4ec0d82fbf8"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "ae90d3bbd76e5134e53cfd35a51841dc9ac3ce028713aabe850dcc2dc94dc43c"
+metafile = true
+
+[[files]]
+file = "mods/manascore-neoforge-4-0-0-2-jar.pw.toml"
+hash = "96e385828e8edb33e7f747dee96379cb8afb952a53ef781454d98bd83a094fe1"
+metafile = true
+
+[[files]]
+file = "mods/mekanism.pw.toml"
+hash = "1650723ae1b9caf85b168a396e82e7d798083683008e829c56628d46687ebf6f"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-generators.pw.toml"
+hash = "68f39e9badae726275f43e27abf6716cc21f8bb84e4b38b47948837bb190ebf8"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-ponders.pw.toml"
+hash = "15cc828ce182e6f0a58fc66a5245bf5f11d3db40178f408fc06dd98055128acb"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "7cecfe937a9b7eef383e3dd8ea92bad67f1166e1153c07c0219f8673fe28f6a9"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "333336dd23874cdca95d35661c88bff672ecf79135277ab00087ec51be8147e4"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "014ca1a2b848601d82a65cb805cc345e9f7b8ad660b1cd3aea85d86cacf86545"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "f8ec091b4aef37610f57e011e13bc87ab5aa543a7ef6047fb5594b5696f843f0"
+metafile = true
+
+[[files]]
+file = "mods/mristrhud.pw.toml"
+hash = "fb9a6025645a7e58f94a5a5954e9ff9bd1cea074e202610b55cdd1cb6101462a"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "e1a1e2af649adbc1ca80cc259e089a548bb32a751d930e4ef349a75cc40797ee"
+metafile = true
+
+[[files]]
+file = "mods/patpat.pw.toml"
+hash = "9c56bbe88960a63f11782cd9eebf6dcdefb58030fe8d932441129cc5949670f5"
+metafile = true
+
+[[files]]
+file = "mods/ping-wheel.pw.toml"
+hash = "95407cebcee392727d6f295015c84961b123c053de8b66b7f09164973ae16e53"
+metafile = true
+
+[[files]]
+file = "mods/the-ponderer.pw.toml"
+hash = "a6452ad1fa3a9362aa99a8eb1a60a748fb587b41d9d683b031fe53714cf179d8"
+metafile = true
+
+[[files]]
+file = "mods/ponderer-lib.pw.toml"
+hash = "1026b7a0092dfd70e9270bba51f772d1b5ddc8fa0af624fce1404a26a8e7f67c"
+metafile = true
+
+[[files]]
+file = "mods/power-grid.pw.toml"
+hash = "ca252aeff7b0e92df50c4c994bd73baabd39dda05f1e2daf7f70f99b305af4d6"
+metafile = true
+
+[[files]]
+file = "mods/create-steam-n-rails-1-21-1.pw.toml"
+hash = "2df02f3bcf9fdd87be2a116f37af94fac4314fdb55bfeaeda5ba1ccb94fd038b"
+metafile = true
+
+[[files]]
+file = "mods/reggadium-neoforge-1-21-1-1-3-beta-jar.pw.toml"
+hash = "e6e4bfc11a00076bc0262780c50edcaf586037fa25481069c42cf8eee385db1a"
+metafile = true
+
+[[files]]
+file = "mods/rpl.pw.toml"
+hash = "85265df7b22725b8dcf60f9fd34babb301a54ce9157f30f96fa1d13f197524eb"
+metafile = true
+
+[[files]]
+file = "mods/sable.pw.toml"
+hash = "099963508ccf303b91037a527939adb459420bd0157707c5e5b7443eb3acbb2d"
+metafile = true
+
+[[files]]
+file = "mods/skinrestorer.pw.toml"
+hash = "c64f44ebbfc316fb30ad5b4d27849b77c6eb3c39b6181dc84e87fcb5055cc483"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "dd18584bd55fb7c4b7b269d8d98422cbfc083d775c3e5472e8bfd94e69d14c07"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "aceddf9e5d605f31c9c2d70c26fb371039c7e87ffe6f08b148fcc84a7e30ff7e"
+metafile = true
+
+[[files]]
+file = "mods/strut-your-stuff.pw.toml"
+hash = "d8704263f0684354cf2be4dd9fd80c7b6a7d14f41ef54ba6cf6cdb91f7210a3d"
+metafile = true
+
+[[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "ed591bb8f5a171a785160c630929a0b041eda9dbca0b3a39cf02901054000344"
+metafile = true
+
+[[files]]
+file = "mods/create-trading-floor.pw.toml"
+hash = "e02587f6b9a21e55b956addc36bdcbe729b75cf9c4e85309b5b92c5a5f0f32b9"
+metafile = true
+
+[[files]]
+file = "mods/veinminer.pw.toml"
+hash = "815587f8f97e5ec5db9815ccc7a2611ff2afb143f5bafcfc28ca70dde8dacb8f"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat-discord-bridge.pw.toml"
+hash = "e0bbbbc693e985fd663ba7ec9138347e75cbf39e47301328b9d354eeecc7fae5"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "225c3e53408217e0cf36d2b362aeb0ca3445ccc2dfd8d6a1bafa52dccf7431db"
+metafile = true
+
+[[files]]
+file = "mods/waterframes.pw.toml"
+hash = "de3f51caf34a647c2052185c747401d7b371b535057d8eca473f1a68ec80d307"
+metafile = true
+
+[[files]]
+file = "mods/watermedia.pw.toml"
+hash = "79665e7462c7dda2c0d1767d64aff961dcc0cac821133f7faca2dc5fb8e59110"
+metafile = true
+
+[[files]]
+file = "mods/watermedia-binaries.pw.toml"
+hash = "8732e9f6dcb6b3dc5ca3460268541d72686fa425bf993a927d983fd9cae5016f"
+metafile = true
+
+[[files]]
+file = "mods/what-are-they-up-to.pw.toml"
+hash = "591701147c444bb9497aa0d0dd0750f9ef2cfc493f0bef93ec7aa95ce79149ae"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "4d1be3837e78ddc779c5a51c56358e66cad62df5e645929c2388b3b5207092a7"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "8aa947d4331348843080fe0bafaa780d652f426a2a693e5e8fd407f4f111cea1"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "dc3a15e5bffce884a8dfde482abfba278693cea9e7ab3b16a8cf68960bd03418"
+metafile = true
+
+[[files]]
+file = "mods/security-craft.pw.toml"
+hash = "9653767edb3142fabe2ce2621f8f6e21389331032ff6b604bac128a44922e9e1"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "075d586d5f2a9a3b21981d051576447dd67a18c39b6a886bd8fb7026d59c8b75"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "51c32d11220d962dddc441ac94b19a216411806db681c06fb859ddcef1cf77bb"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "4accadb19c2e3a9fbca833d4fa4fecf9eb049136646aac21705b699b6abe68a3"
+metafile = true
+
+[[files]]
+file = "mods/dragonlib.pw.toml"
+hash = "9ad84518da4a6eb222dbd541420836dc00b5796d1a8c850dc8ac1aa92a01ceec"
+metafile = true
+
+[[files]]
+file = "mods/stackablepotions-forge.pw.toml"
+hash = "fa3ffa4bf9fe34bce127d16e30dfa9b7c35a980feef75298d15ac1a684367506"
+metafile = true
+
+[[files]]
+file = "mods/welcome-screen.pw.toml"
+hash = "e79f3520270ef3be40279971b285adc858d3babfaf307bedd154d94ad50aa26f"
+metafile = true
+
+[[files]]
+file = "mods/necronomicon.pw.toml"
+hash = "92c77bfb1b2cf55f30eae5e4912939f8ecff4c0d04a542cfc8b0c77d8257beb5"
+metafile = true
+
+[[files]]
+file = "mods/ding.pw.toml"
+hash = "7cc9c46ca6b8471a4be63c3f35fd1b95d87a3e41e862908952a1a0210a4ec4f5"
+metafile = true
+
+[[files]]
+file = "mods/ichunutil.pw.toml"
+hash = "20873f1826536f35f755f7579f713430abaa06dd668dfc5f1b0d4262e8c334e5"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "81a33c444b08b96aa836dd24d77514b5bf968cdc55bbdcfdd09972d76f1668f2"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "11bad3ada0410be09b7afb5b887d9a610e1a2d67f70cf858b2492d52417b672e"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "490f57b2747e5bb3ae045df1958c4b4a88fef0fb8ed0be054846b7b13222a83a"
+metafile = true
+
+[[files]]
+file = "mods/create-big-cannons-security-breach.pw.toml"
+hash = "c9f9436502512d21759ffa98ff9d63410a9a98077e7bb78374ca9e9a628f8826"
+metafile = true
+
+[[files]]
+file = "mods/earth-platform.pw.toml"
+hash = "d8ba7181794990f80c7c2e95c0d79154f644d94324173c34f70ac2dba101c963"
+metafile = true
+
+[[files]]
+file = "mods/chapters.pw.toml"
+hash = "5197bbac363dc5424a498d61d6d03a13ef91c1d5fb30f421a7bfd8b6f7abaf14"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "299eea4effbc764bdeff28064bc86bae0b1ec95c2be684a86dd0b56e3d492bca"
+metafile = true
+
+[[files]]
+file = "mods/create-alerted.pw.toml"
+hash = "5ea56ebf086af64d55b23ebca9e5fba846d2af55ef08ab1b37b744ff21f857b4"
+metafile = true
+
+[[files]]
+file = "mods/veinminer-enchant.pw.toml"
+hash = "d99ea888ab95bc77c9bf6e95859c5c038c830328eac199ced613b2eadc5536c9"
+metafile = true
+
+[[files]]
+file = "mods/fast-leaf-decay.pw.toml"
+hash = "b67f47dd7b2c0e550176a09d3187fc813bf2cdaea6b3ecd6c0b61d953eacd225"
+metafile = true
+
+[[files]]
+file = "mods/treechop.pw.toml"
+hash = "bafd3bd317fbe8cedde36aa9333f7ba65552b2b589b829f5dfe1a8decb4372d1"
+metafile = true
+
+[[files]]
+file = "mods/corpse.pw.toml"
+hash = "c9f6da1764388e44d695ce4c069ec8b08a0f854577bd9f1171aa9339690f20a0"
+metafile = true
+
+[[files]]
+file = "mods/corpse-x-cosmetic-armor-reworked-compat.pw.toml"
+hash = "c44f3c72033c6f31164df1efa900bba72fdb70148406f36bddb84bc51755a5a3"
+metafile = true
+
+[[files]]
+file = "mods/cosmetic-armor-reworked.pw.toml"
+hash = "22414248cd5e8773e6f055cf1f8705845c35329a229d7497d241fb0a09928eb1"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-mekanism-compatibility-continued.pw.toml"
+hash = "65e9b58ad71616276f85d5565640a10c574840f87671a331d07552d4925fa50c"
+metafile = true
+
+[[files]]
+file = "mods/friendswine.pw.toml"
+hash = "2d9d7082ce59fef60c4bceff2e1b7e3c825e08a7d960df3f53356679035cd5d9"
+metafile = true
+
+[[files]]
+file = "mods/wavify.pw.toml"
+hash = "e0652420fd07bc88dc4619582ef2ee244b6075dd2bb312c2ce40d45ad595477e"
+metafile = true
+
+[[files]]
+file = "mods/create-treadmill.pw.toml"
+hash = "36f6be38354efc449fc054a12eff5ee95a1c0aab4cb54c0717c355143ed14510"
+metafile = true
+
+[[files]]
+file = "mods/create-electric-blaze.pw.toml"
+hash = "273ab9b0b5673336a8cb8171fec11bfb9d574487be52ee1de475205597bb03d6"
+metafile = true
+
+[[files]]
+file = "mods/dashpanels.pw.toml"
+hash = "afd3463c8729f29a7ceed3edd50f1b230fc384c8e80ab394e4f4e564af989af2"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "0484210b9c30c9c5c6e41f0a242a38783b603e4251176b0f8146049f0f22b578"
+metafile = true
+
+[[files]]
+file = "mods/quark.pw.toml"
+hash = "d835bfdb48f6a03245f42b44bfcc95f9a22ac506b2cbda2521af0f527a509763"
+metafile = true
+
+[[files]]
+file = "mods/zeta.pw.toml"
+hash = "a26ca3a00cdbad03baa237db5a17777e03af659038b553fb76c7da341bc55f5f"
+metafile = true
+
+[[files]]
+file = "mods/modpack-update-checker.pw.toml"
+hash = "3f37cf0c3262ad9c3924cd3b1e42829650b2ef1d35532c442ebfe27c71d79345"
+metafile = true
+
+[[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "fa2cb0c86f5b47844330c18e9091f3f138578d70579a6d27bb6ca30d0229d42f"
+metafile = true
+
+[[files]]
+file = "mods/chest-preview-plus.pw.toml"
+hash = "3cdfbdab7a27625b8b4ff052a7a88bc1388c29aa6a5ef4724bbfcf7de996d4e3"
+metafile = true
+
+[[files]]
+file = "mods/sable-cleanup.pw.toml"
+hash = "f37ba086c1ba5f0f4583da8bf82f4bc091bab2288e3b538440c2229b3f914d85"
+metafile = true
+
+[[files]]
+file = "mods/linear-bearing.pw.toml"
+hash = "df700a5f01b62ebf1d727eb8ae606fa9cbf8cd0cec71ad3631e892fafecacbcc"
+metafile = true
+
+[[files]]
+file = "mods/linear-bearings-fix.pw.toml"
+hash = "98695812544b2319c9381f3f935ae9fbbfd05bf1cb91e643de7d5f45fa1a5680"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "e93f17e24c18a1633dca7ff302738fab1a12651de2414715fdebabfd6f917f7f"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/font/default.json"
+hash = "bc3086a5f7cba11aa5aa1b0ee1eb8bc12511ea925fc815058f4cfc0945e375e1"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/admin-seav.png"
+hash = "912a3d4e4225db2c13c67bae0e90da43297af567f641fc323eb4c3695e0ba391"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/adminbyrg.png"
+hash = "ccc5a5b512cf5d71412c480dfd5f9dc19e54a6fe3194f2b3e31e4db1afe29626"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/bluebyrg.png"
+hash = "0d26b3c1f2b2925f7cd1bb8f867f86744fa50dfd74aee2ae613d9370cc32308f"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/broadcast-seav.png"
+hash = "f3eec29e8d5c9999ec819a433ecd78aa7dc78506b452286a55b1d959ee5e851f"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/builder-seav.png"
+hash = "a03920465c08d49e066619a5d53c997490719811bb36f21ec740dcd679236ce5"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/builderbyrg.png"
+hash = "cf92fd06a4907c3ef2e99ba5bedb6cb0398e6b95ad6e59090debb3f95a27db94"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/designer-seav.png"
+hash = "9063d96cc112c57f481828ad3f8ff1cbdf8fca5a43d4bb878244394aa48e61c9"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/designerbyrg.png"
+hash = "6585bf76bad2e8e16ed9a308d844facbf0da69e5b510941f7656e34c586d7804"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/dev-seav.png"
+hash = "17ed7d5db4e6da5953b17ac84fe4f7c706d454c5375e61c92716c427aad749dd"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/devbyrg.png"
+hash = "074e25ea2697271a47d2b338c6f631807eb8772e94c15e02dd7d2c1108bf7df4"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/devlbyrg.png"
+hash = "52cadf1476b4445ecdcb370d5cc05321b8235a98f70c4cba442dfd3d6d707bb4"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/donatorbyrg.png"
+hash = "07bbadec1e90e9584c685be50eaa76228f1fa12e75fccf6294889ce3d9f09e7e"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/elite-seav.png"
+hash = "0614be2f22aecfe7dac7571ec7528b595d4a42ef4ec9f527604e0e3608683d6d"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/elitebyrg.png"
+hash = "5f36b447515a63ea56945215ceb74b693420a1e73dea7420670b248478cb1715"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/eliteplus-seav.png"
+hash = "f1f2ac6935ecfe84ed51cd6e7149a271c686e94fe7f5bc2464dffa6326b196a2"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/eliteplusbyrg.png"
+hash = "d91d2c4c3332e6ccb11fe230414ed06f29c7a241505b8b35e54dd5c00fc57d95"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/eventsbyrg.png"
+hash = "8d4abd22767736d23b69209a014e1ee57bc322f679a2c65b5464c88af9135fba"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/god-seav.png"
+hash = "f31d190bf3fe4c01899f13e203fee19e423a19990a5e384c39be36e6605c3c6c"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/godbyrg.png"
+hash = "839fde85fd8282145461fc3d52fee4b6b26ba4b03c139e89104700d6f4d3bc8b"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/greenbyrg.png"
+hash = "7171df288f429bcddca5baea8cce271bd22e9a6ca7690c4b1e36299cda79297f"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/helper-seav.png"
+hash = "41286b8b95779dfa07aa9b00c26f2d0b0177d668c59f3148856bec1f6ec1f729"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/helperbyrg.png"
+hash = "eab4d8fcb7cac58be00cdf09a9c713f668007875052a797763248549aecdaf3a"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/manager-seav.png"
+hash = "6cd6766ff51ed853077a74e870542a53d17b382e8169c812cd68d276da1b5ec0"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/managerbyrg.png"
+hash = "c8eb28dc42c977c0ad7c434965b603188cdf99b34f090d933aefa177b8dfaa2c"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/media-seav.png"
+hash = "f25b15ad10b860f898035e7160edcc2e2a6fd21b8961bd98cfcae08f7f6e5c8c"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/mediabyrg.png"
+hash = "85a478fadd739fc487b9d2a267592f50581f20e7847e7e8a6a33460081f88b26"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/member-seav.png"
+hash = "8a4531bd90a3a51700f1aceb933520ae6265e28fe2910bc561a197c96c58362a"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/memberbyrg.png"
+hash = "dd8becfbc0d9a371289cd081f49d21731b44c852416ce465315f7301508e07ec"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/mod-seav.png"
+hash = "9890fd6191fcf4460388462a36a82f1fb67a6586d323bf16b383f727d8bbf34a"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/modbyrg.png"
+hash = "9d425ed1c2591f46b1b8faffa8c38337816166ce2d79396d0454a1f1ecc1fffc"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/modlbyrg.png"
+hash = "7d01738da0bc30816a8cc84bc14f24ea38f1e86ea6487ff976106a639cd5e5ab"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/mvp-seav.png"
+hash = "d40fcafec1d36a06a21d8db81a2b4dd591e7eb9346322c2c3921294ddb23eb0f"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/mvpbyrg.png"
+hash = "7a9775a1266f2aba372cccb943f7ad119c6f00589956fef350b59362b384c8e2"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/mvpplus-seav.png"
+hash = "3f648132d1f06fc734a13105c67bdfdc054567252bf98c9dabfebfcd1af569d2"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/mvpplusbyrg.png"
+hash = "9a337c762551cabf04c49bc5361e0d935c5a6b1f0879295586cb3fba5cc0aeb1"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/mvpplusplus-seav.png"
+hash = "5928369d83c32cbca03631caec715357ea2b9aecdde16dd6307942cfdeda6323"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/mvpplusplusbyrg.png"
+hash = "feddd535aa3ccd1a699674f5a3a860e5d7aba773b801e2c0e51327d1b25e82e3"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/noob-seav.png"
+hash = "e1609dd7907c5383b04e6e42e5debee65a13c0a31fcb47674fd16f717d2291ca"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/noobbyrg.png"
+hash = "d40cc6d733b6eba19fe0541259e8bc84b80740609b18c38f231cdb998d0cdd96"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/npc-seav.png"
+hash = "5aa45e8559b7c074726cf8a1e74fc95158d07ea8dff9b8490016bc179d359798"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/og-seav.png"
+hash = "939efe62f741c66a6892e3c01acf44e9716d828e7b47fdf69fdb322570d62660"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/ogbyrg.png"
+hash = "f53a39f7d2d407e966e31c4164e1eb109a089861896ea3be70655228a5d1e58a"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/owner-seav.png"
+hash = "ecda10261c297b3f0613473bfa3d0e99a9259ce46a0d5d7a5e50f254e9f40ed4"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/ownerbyrg.png"
+hash = "6bccae8f9c417923eab6e05a973e1aed90894e37904cdf3699e09ea090dbf790"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/partner-seav.png"
+hash = "52b3206e292ceb145b52c1384732d6892cba40bd4b911d5802859ee9a8b4f028"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/pro-seav.png"
+hash = "b3048878d3708d176ea3618f3a51577aeaa224b241af709c1386a691d91d657a"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/probyrg.png"
+hash = "94900b51b4b06471fe3fd183ecb8412854e12f1a88d7cb2edb7befdcf9b1de83"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/redbyrg.png"
+hash = "19c039af2ba6a46084ad41bfbd4eafcfe69f5879fdc98383d85618de3c5b5d09"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/tiktokbyrg.png"
+hash = "ebeb9389ec2a1c88999f1c656385c547d57f3d87bdf95486c94cc7952aa5eff5"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/twitch-seav.png"
+hash = "061f13aec5d150719b9bd25973f239c5f602f021326330a505f9ea4ac024c166"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/twitchbyrg.png"
+hash = "a13fd63b54a398b9ee5816217715dcccb560a53c0813a8e0cbb7bbb2d01dd4fc"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/vip-seav.png"
+hash = "2e38d4e50758239d496448c71f6c07688551409e7d2cef479e6959415f9adf77"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/vipbyrg.png"
+hash = "4c3d6a58a4a8ad4f04c12a505372c11d5e8a83d22f6f211fd3e106bdf3a760bb"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/vipplus-seav.png"
+hash = "bd46a08711672d4d98bdbe7d2f98d9a4204af5835abf24a3fd2f03383d7f99db"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/vipplusbyrg.png"
+hash = "d03c5206c74b973b6f1f94dbac881ecbddd0de7fb2690baa018c5619400c3c42"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/yellowbyrg.png"
+hash = "a144d051e87dc908d4e88d55b11d00b25fdac52d72e8ae871bb1b79ddd04fe1f"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/youtube-seav.png"
+hash = "a8f11f4820d32475d70c69a62e1634e2120d4ab7f4a9b833968a01f8833956c5"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/assets/minecraft/textures/ranks/youtubebyrg.png"
+hash = "80f8520314dd9f20bb41ebc154c977b8725d56641f8c5fe89e1b1e8b79f4a31e"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/pack.mcmeta"
+hash = "f1a541a2a2ce4a23f46b719fc60443f99941f3d97fd7deb006e34c39461c40fe"
+
+[[files]]
+file = "resourcepacks/ThreadCraft Resources/sborka.json"
+hash = "7e2da77854efc32bfc457915d4764a5801691c81dcd104632e0e63d7aa6526af"
+
+[[files]]
+file = "servers.dat"
+hash = "1feea2e1a7a67451a727913d99b1a7f829c20343a75bf1acc5674180e38b75e9"
+
+[[files]]
+file = "banner.png"
+hash = "e96d12f2e325ab453e348127f50a261da8cad28995307f6be2181200af631748"
+
+[[files]]
+file = "config/crash_assistant/config.toml"
+hash = "f72ad32af74d0c1b1e6db96b0a71a7c1ea8d7363fd70dac3dca80d8b8eaa465b"
+
+[[files]]
+file = "config/fancymenu/assets/discord.png"
+hash = "cdb5527741543ac6e3dc84a4ac6621b9c9434436c770bf2a964ec8896db94192"
+
+[[files]]
+file = "config/fancymenu/assets/mristr_team.png"
+hash = "c4a6da2ccee024f72e374e094a8c58870eb05361665f95c64b37995d481d1fe8"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/threadcraft.png"
+hash = "3a864f12be7e9ffd27f792e53490362f615d4f025884440cb5b0cfb15081fbb0"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/window_icon_16.png"
+hash = "8416c7b1a71cd7c435d4327f7098db01d42fae426c4e9fe8868eb0097e7dac2b"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/window_icon_32.png"
+hash = "bfac07cb50e86124535501beb60197bc6ea8df27b0816175cca6c3cc5eac6f9c"
+
+[[files]]
+file = "config/fancymenu/assets/splash.txt"
+hash = "79e607c4820697920dedf3b4a4f90bc68664375c357db3feedf0f7dca7d1883e"
+
+[[files]]
+file = "config/fancymenu/assets/telegram-logo-png_seeklogo-490015.png"
+hash = "c7bbd4d376c48e185b7696d592c8b79f4aae2109995eac10427df7016324677b"
+
+[[files]]
+file = "config/fancymenu/assets/telegram.png"
+hash = "dd98b8e595732cc7270139ba2af410e1b0fc70a28c4fdfaa51d511945180082b"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "ebede651482cc7dafd4029c5530366d14d0818468882fc0e45aae5868f66bdad"
+
+[[files]]
+file = "config/fancymenu/customization/com.jab125.mpuc.client.gui.screen.changelog.newchangelogscreen_layout.txt"
+hash = "e9dbbc45b95336e38409527b9ffb9fb0cc0081995c0ff846d0c76b196e64e418"
+
+[[files]]
+file = "config/fancymenu/customization/drippy_loading_overlay_layout.txt"
+hash = "19e77a3da2e26d251da2e2d7549af8a557ae659772fc23a50cf48f7b669e0989"
+
+[[files]]
+file = "config/fancymenu/customization/pause_screen_layout.txt"
+hash = "6dbb68491f67bab3b8e18644a5f2319f78d6bdd4b69f83fdf8e2b00b88fea290"
+
+[[files]]
+file = "config/fancymenu/customization/play_layout.txt"
+hash = "931f29ad86a6e9df328b485e22ad598bfba1dfa5271fc3f5446dbd8ca8a6bc75"
+
+[[files]]
+file = "config/fancymenu/customization/sborka_menu.txt"
+hash = "40b09767ce1b5c5cf4160163ce44d48b7178663c7672d379aecacaf29420645d"
+
+[[files]]
+file = "config/fancymenu/customization/welcomescreen_welcome_layout.txt"
+hash = "96862605ce54273c22ab6da92132e13749a074dada19b455e231cb5fd660088b"
+
+[[files]]
+file = "config/fancymenu/custom_gui_screens.txt"
+hash = "da7b608deefb02c3a5b309a7ea9094dd57effe511a60b120172c57f2625ce8ca"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "c260b2d414f4ed6c70420c0e2d6fe40506f99c1a65e26c24887973873607f8c5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/23f2f7b2d5e479bf.snbt"
+hash = "0df320986f09f6d8e9b90548f7d05467e723995aa7c7c79b4117a8466dd7f9ee"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "27a578286f693b0fcdf521c068cdb6b57863975b0290dde25712fe9662782d6e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "c6e4e410aed375e08e1ce061216c2f4b9a7f894a600d6e2a7ccc0603752175fc"
+
+[[files]]
+file = "config/modpack-update-checker/config.json"
+hash = "12ce182a700a0fad2022ee8438f555a541756861b168ad38565c26324675a9b9"
+
+[[files]]
+file = "config/modpack-update-checker/modpack-info.txt"
+hash = "57a770503b8a9f0201d83d80daad2818e6f39f23b41693ab35d1b21cf8276da1"
+
+[[files]]
+file = "config/mristrhud-common.toml"
+hash = "a14570c7b506d8e774e8b454422e1d4979f560d0671981655dc1c77d218d7777"
+
+[[files]]
+file = "icon.png"
+hash = "d5e64dd9b1332a2e1082fc07627bd179c5e8203f8cda15908f002235ecfa0c1a"
+
+[[files]]
+file = "kubejs/assets/cbc_enhanced_shells/lang/ru_ru.json"
+hash = "e2e6b4c492ab70276c74bdb5b898413cf30520624f47334741c0dffa954db27a"
+
+[[files]]
+file = "kubejs/assets/ji-afk-cinematic/lang/ru_ru.json"
+hash = "f7d58af92f05e0fd0121836926620dfe556ff6558a5a3c2cb8148ab37c3a3e62"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "d22f29cee283e697e33976735d676403ace8c0daeef02c772106a6dc4f73aaf3"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/ru_ru.json"
+hash = "d22f29cee283e697e33976735d676403ace8c0daeef02c772106a6dc4f73aaf3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/mristr.png"
+hash = "83362e74bb8e5d91ffecbc37e17ee76a76021f760cb91bfeed25ba71f673d729"
+
+[[files]]
+file = "kubejs/assets/modpack-update-checker/lang/ru_ru.json"
+hash = "ac06ba655b821d5e690fe63cc8e3ada42a4432b3ce87010e20682839e4cde91a"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/function/load.json"
+hash = "0b978609f615836440ae99b77881e02fd92deb8f3faf14a311da856c79d3c45d"
+
+[[files]]
+file = "kubejs/data/sborka/advancement/mristr.json"
+hash = "6a5511160f643bee0bf0f9c3a6ddc054d7a5bd154592d5a667bf089495d42c04"
+
+[[files]]
+file = "kubejs/data/sborka/advancement/novoe_dostizhenie.json"
+hash = "74cd20833150f7d86484f9c149c4d4698c3b7bfff29d7b13097b8cd2c55d5225"
+
+[[files]]
+file = "kubejs/data/sborka/advancement/novoe_dostizhenie_2.json"
+hash = "8557257c1b0c1d2e4c4f45477ecf43ac456e25ed87cac8171711695f0bf05b43"
+
+[[files]]
+file = "kubejs/data/sborka/advancement/novoe_dostizhenie_3.json"
+hash = "a1ed65bd0935d41a15c94087ac6dfe175ab72a40cb5456e654fe404ad036fdda"
+
+[[files]]
+file = "kubejs/data/sborka/advancement/starter_kit.json"
+hash = "0ad697618af92b272f8eb134056c29fb5dee17cb8ddcd27dab840f57c883595d"
+
+[[files]]
+file = "kubejs/data/sborka/function/starter_kit.mcfunction"
+hash = "89890c4ca97ea90698ea9470f8068a34e749550be525ee03dd314f552abfb40f"
+
+[[files]]
+file = "kubejs/data/sborka/function/world_load.mcfunction"
+hash = "e407c9a427236a5de148e5b48c628a7b48aa054fcef2a23ce1182be5ebd9fb65"
+
+[[files]]
+file = "kubejs/data/sborka/function/world_rules.mcfunction"
+hash = "ba06ec14d2e8342a967f534b0cb3fb967ba302db11ace1e3d16e55532ce093d2"
+
+[[files]]
+file = "kubejs/server_scripts/recipes.js"
+hash = "a6f939794beaf8a9c047608185a2c09f2a295daefd1b7fbe044c2d912ba956d7"
+
+[[files]]
+file = "kubejs/server_scripts/stages.js"
+hash = "6176e646c3660702526fd8263972c9df66cbb471ef6a17819e30212287e958be"
+
+[[files]]
+file = "kubejs/startup_scripts/sborka_items.js"
+hash = "2eaec27827477c56385884acbd06ce6cd4a57fce189b5be77b05790c0faeb090"
+
+[[files]]
+file = "kubejs/startup_scripts/sborka_item_tweaks.js"
+hash = "f83c5b8c7eeaf9e0af2f826a658ec9470b754fe155e712610ad60e0a4c432f7f"
+
+[[files]]
+file = "mods/manas_cosmetics-neoforge-client-1.0.7.jar"
+hash = "1121206539eb96df605b6f1cd6bdea9f21224f6694ab61d54603d64732373f08"
+
+[[files]]
+file = "mods/manas_cosmetics-neoforge-server-1.0.7.jar"
+hash = "0870897c1b62f6b52abadae87148c3acfe80e6a52ba90019fe0c58a06dfb5343"
+
+[[files]]
+file = "mods/Nulls-Christmas-Decor-0.7.0-NeoForge-1.21.1.jar"
+hash = "ed46da44a038b2df02380196b725a304b26d6ea7504e9cec87a23511c3003bef"
