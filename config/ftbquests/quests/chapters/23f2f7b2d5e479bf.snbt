@@ -133,10 +133,9 @@
 			dependencies: ["43D3B4F94A0F903B"]
 			id: "409757068224EFA3"
 			rewards: [{
-				id: "446F1F89BEB12116"
-				type: "stage"
-				stage: "mristr:mristritem"
-				add: true
+				command: "/kubejs stages add {player} \"mristr:mristritem\""
+				id: "33CF8116369EE7CB"
+				type: "command"
 			}]
 			tasks: [{
 				id: "720E426D6E3C334B"

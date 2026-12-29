@@ -1,0 +1,12 @@
+filename = "createstructures-neoforge-1.21.1-1.0.0.jar"
+name = "Create: Structures"
+side = "both"
+
+[download]
+hash = "e27651c383b53626232a27d064a5c91bc317b922ef3fd4c5d6e6bc010446d63c9f24f3c2196bd420f8ede667db2047386182aa55aa8d60b73c7365a62b725850"
+hash-format = "sha512"
+url = "https://cdn.modrinth.com/data/GUjmOTOL/versions/9VT7B0NX/createstructures-neoforge-1.21.1-1.0.0.jar"
+
+[update.modrinth]
+mod-id = "GUjmOTOL"
+version = "9VT7B0NX"

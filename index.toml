@@ -616,11 +616,6 @@ hash = "c9f9436502512d21759ffa98ff9d63410a9a98077e7bb78374ca9e9a628f8826"
 metafile = true
 
 [[files]]
-file = "mods/earth-platform.pw.toml"
-hash = "d8ba7181794990f80c7c2e95c0d79154f644d94324173c34f70ac2dba101c963"
-metafile = true
-
-[[files]]
 file = "mods/chapters.pw.toml"
 hash = "5197bbac363dc5424a498d61d6d03a13ef91c1d5fb30f421a7bfd8b6f7abaf14"
 metafile = true
@@ -741,8 +736,48 @@ hash = "98695812544b2319c9381f3f935ae9fbbfd05bf1cb91e643de7d5f45fa1a5680"
 metafile = true
 
 [[files]]
+file = "mods/terralith.pw.toml"
+hash = "1b521901bdfe1e909e811d31a98f81493fd51179990ab3fffaf36b8a504b5b8e"
+metafile = true
+
+[[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "9f1843556ae9f1567cca6bddabc3e37f6ca68bd0fcd2078d291ef14523e02dbb"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "c8532023949ab5d038745437a7203d4e31af56d04725175c671fb2a5bb70d98f"
+metafile = true
+
+[[files]]
+file = "mods/create-structures-nikrecs.pw.toml"
+hash = "d52a6e6078d49ffb731a839fcf423afa05aaf8c00d8bdbd38841eff04ebebc26"
+metafile = true
+
+[[files]]
+file = "mods/create-structures-arise.pw.toml"
+hash = "e2e36aa5b58c7a4c7d9ee032a75b8920ef24070bfdfe2759fc7231abbd00931b"
+metafile = true
+
+[[files]]
+file = "mods/create-easy-structures.pw.toml"
+hash = "6ae493f49d4af2a344729eccd2d9ed01646e4209397dc39f35f8373ed3a2db9f"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-discovery.pw.toml"
+hash = "29e8cb65fed9903094c42f6986ee862ce04aa5ccc2dfe88ea2142b60c0c67bba"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "50459907007d64738409d2b429d74ad02d320f3f27d0343d455cced6e9f03ae3"
+metafile = true
+
+[[files]]
 file = "options.txt"
-hash = "e93f17e24c18a1633dca7ff302738fab1a12651de2414715fdebabfd6f917f7f"
+hash = "65f87ab75fa4d321090df1a5f4747ff83ddf69a71d71a9c527c77cbd00ba9d71"
 
 [[files]]
 file = "resourcepacks/ThreadCraft Resources/assets/minecraft/font/default.json"
@@ -1046,7 +1081,7 @@ hash = "19e77a3da2e26d251da2e2d7549af8a557ae659772fc23a50cf48f7b669e0989"
 
 [[files]]
 file = "config/fancymenu/customization/pause_screen_layout.txt"
-hash = "6dbb68491f67bab3b8e18644a5f2319f78d6bdd4b69f83fdf8e2b00b88fea290"
+hash = "19cb948be22c2225101ae6fae8ef425f90e6a7aead84e65b3357c3078e5f316c"
 
 [[files]]
 file = "config/fancymenu/customization/play_layout.txt"
@@ -1066,11 +1101,11 @@ hash = "da7b608deefb02c3a5b309a7ea9094dd57effe511a60b120172c57f2625ce8ca"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "c260b2d414f4ed6c70420c0e2d6fe40506f99c1a65e26c24887973873607f8c5"
+hash = "1dbec96668a60d49e6100fb5f11ff2a5776b5660d8abe797941a9353e212a0a5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/23f2f7b2d5e479bf.snbt"
-hash = "0df320986f09f6d8e9b90548f7d05467e723995aa7c7c79b4117a8466dd7f9ee"
+hash = "7ccaf957fdea903465797d5082651abc835be57a2ba8656bd93973249799adab"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1082,7 +1117,7 @@ hash = "c6e4e410aed375e08e1ce061216c2f4b9a7f894a600d6e2a7ccc0603752175fc"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
-hash = "12ce182a700a0fad2022ee8438f555a541756861b168ad38565c26324675a9b9"
+hash = "6f6b0ac83b454256a3c2e78b79173e9a88235df7b2755d6bd3f1fc2892a25de3"
 
 [[files]]
 file = "config/modpack-update-checker/modpack-info.txt"
@@ -1158,7 +1193,7 @@ hash = "ba06ec14d2e8342a967f534b0cb3fb967ba302db11ace1e3d16e55532ce093d2"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "a6f939794beaf8a9c047608185a2c09f2a295daefd1b7fbe044c2d912ba956d7"
+hash = "a32b8b5e5c344ecb47bd03a3b838a378ab45756ee857d7a85980f9fcd82c8ac6"
 
 [[files]]
 file = "kubejs/server_scripts/stages.js"

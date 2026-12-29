@@ -1,18 +1,15 @@
 ServerEvents.recipes(event => {
   event.shaped(
     Item.of('mekanism:creative_fluid_tank', {
-      mekData: {
-        FluidTanks: [
-          {
-            Tank: 0b,
-            stored: {
-              Amount: 2147483647,
-              FluidName: 'minecraft:water'
-            }
-          }
-        ]
+  'mekanism:fluids': {
+    fluid_tanks: [
+      {
+        amount: 2147483647,
+        id: 'minecraft:water'
       }
-    }).strongNBT(),
+    ]
+  }
+}),
     [
       'AAA',
       'BBA',

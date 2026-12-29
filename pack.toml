@@ -2,11 +2,11 @@ author = "mristrTeam"
 description = "A modpack created for the ThreadCraft server"
 name = "ThreadCraft"
 pack-format = "packwiz:1.1.0"
-version = "1.1.0"
+version = "1.2.0"
 
 [index]
 file = "index.toml"
-hash = "fa97ee2549804c9d688d259fe8ac868c44c0687ad26ca9905e64c704d04af2c9"
+hash = "ead3cd9b29e8b3ff83b3e67c490139e285a23a75283f1e9e9286cf70678ab4e7"
 hash-format = "sha256"
 
 [versions]

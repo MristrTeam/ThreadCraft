@@ -1,6 +1,6 @@
 {
   "schemaVersion": 9,
-  "currentVersion": "1.1.0",
+  "currentVersion": "1.2.0",
   "modpackName": "ThreadCraft",
   "modpackAuthor": "mristrTeam",
   "modpackReleaseType": "stable",
@@ -8,7 +8,7 @@
   "advanced": {
     "bccEnabled": false,
     "expandButton": false,
-    "updateCheckerType": 2,
+    "updateCheckerType": 1,
     "retroWarning": false,
     "modpackMods": []
   }
