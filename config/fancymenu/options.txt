@@ -7,7 +7,7 @@ S:custom_window_title = 'ThreadCraft';
 
 ##[customization]
 
-B:modpack_mode = 'false';
+B:modpack_mode = 'true';
 
 ##[tutorial]
 
