@@ -778,6 +778,7 @@ metafile = true
 [[files]]
 file = "options.txt"
 hash = "65f87ab75fa4d321090df1a5f4747ff83ddf69a71d71a9c527c77cbd00ba9d71"
+preserve = true
 
 [[files]]
 file = "resourcepacks/ThreadCraft Resources/assets/minecraft/font/default.json"

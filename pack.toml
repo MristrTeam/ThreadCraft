@@ -6,7 +6,7 @@ version = "1.2.1"
 
 [index]
 file = "index.toml"
-hash = "92bee4e89eec0ead6ba8b749e4bb13e1c9a3dca512c375272a9256c2eb29783a"
+hash = "7617e35f702a9430ad9d0bc2445ea9161f4130b059544e2033c54566e5490976"
 hash-format = "sha256"
 
 [versions]
