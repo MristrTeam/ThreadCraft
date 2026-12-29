@@ -1,2 +1,0 @@
-resourcePacks:["vanilla","file/ThreadCraft Resources"]
-key_quark.keybind.lock_rotation:key.keyboard.unknown
